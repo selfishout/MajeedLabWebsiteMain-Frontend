@@ -56,6 +56,23 @@ export const teamData = {
       }
     },
     {
+      id: 'chetan-shrestha',
+      name: 'Chetan Shrestha',
+      designation: 'M.S. in AI · Agentic AI, Generative AI, Deep Learning',
+      degree_type: 'M.S',
+      email: 'chetansthapp@gmail.com',
+      research_interests: 'Generative AI, Agentic AI, Computer Vision, Deep Learning',
+      bio: 'I am a Master\'s student in Artificial Intelligence and a Graduate Research and Teaching Assistant at the University of Wyoming. My background combines academic research and three years of professional experience in AI-driven application development, data analytics, and intelligent automation. My research interests lie in Generative AI, Agentic AI, computer vision, and deep learning, with a particular interest in developing intelligent systems that integrate perception, reasoning, and autonomous decision-making for agricultural applications.',
+      start_date: '',
+      image: '',
+      cv: '',
+      social: {
+        linkedin: 'https://www.linkedin.com/in/chetanshrestha00/',
+        github: 'https://github.com/chetanstha',
+        website: 'https://cshrestha.com.np/'
+      }
+    },
+    {
       id: 'omor-faruk',
       name: 'Md Omor Faruk',
       designation: 'Ph.D. Candidate · Artificial Intelligence and Reinforcement Learning',
