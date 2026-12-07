@@ -2,6 +2,28 @@
 export const newsEventsData = {
   news: [
     {
+      id: 7,
+      title:
+        'Agent3DRES: A Training-Free Agentic Framework for 3-D Referring Expression Segmentation in 3-D Gaussian Splatting Scenes',
+      subtitle:
+        'New IEEE Access paper by Ali Torabi, Sanjog Gaihre, Md. Mahbubur Rahman, Md. Omor Faruk, and Yaqoob Majeed.',
+      content: [
+        'AgBodied Lab has published Agent3DRES in IEEE Access: a training-free agentic framework that grounds free-form language such as “the chair by the window” to the correct primitives in a 3D Gaussian Splatting scene. Instead of collecting paired language–mask labels for every new environment, the system composes frozen vision-language and detection models through explicit reasoning over the Gaussians.',
+        'Across a four-stage pipeline—query reasoning, label-aware proposals, a disambiguation cascade, and object-level grounding—Agent3DRES reports 40.24% mIoU on the full ScanRefer validation split (9,508 queries) and can answer common queries in about one second without task-specific training.'
+      ],
+      date: '2026-10-19',
+      category: 'Publications',
+      author: 'AgBodied Lab',
+      image: '/images/News/Agent3DRES-pipeline.png',
+      imageAlt: 'Agent3DRES four-stage pipeline overview for 3D referring expression segmentation',
+      imageLayout: 'contain',
+      featured: true,
+      externalLink: {
+        url: 'https://doi.org/10.1109/ACCESS.2026.3745071',
+        label: 'Read on IEEE Access'
+      }
+    },
+    {
       id: 5,
       title: 'Md Omor Faruk successfully defends Ph.D. preliminary exam',
       subtitle:
