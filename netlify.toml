@@ -8,8 +8,19 @@
   NODE_VERSION = "20"
   NETLIFY = "true"
 
-# SPA fallback if you switch from HashRouter to BrowserRouter later
+# SPA fallback for BrowserRouter clean URLs (/about, /publications, …)
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
+
+# Help crawlers find the sitemap quickly
+[[headers]]
+  for = "/robots.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Content-Type = "application/xml; charset=utf-8"

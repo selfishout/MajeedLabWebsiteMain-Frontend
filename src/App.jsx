@@ -1,4 +1,4 @@
-import { HashRouter as Router, Routes, Route } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import './App.css'
 import About from './pages/About/About'
 import Home from './pages/Home/Home'
@@ -9,11 +9,13 @@ import ProspectiveStudents from './pages/ProspectiveStudents/ProspectiveStudents
 import Navbar from './components/Navbar/Navbar'
 import Footer from './components/footer/Footer'
 import Layout from './components/Preloader/Layout'
+import Seo from './components/Seo/Seo'
 import React from 'react'
 
 function AppContent() {
   return (
     <Layout>
+      <Seo />
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
