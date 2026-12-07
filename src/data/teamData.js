@@ -56,23 +56,6 @@ export const teamData = {
       }
     },
     {
-      id: 'chetan-shrestha',
-      name: 'Chetan Shrestha',
-      designation: 'M.S. in AI · Generative AI, Agentic AI',
-      degree_type: 'M.S',
-      email: 'chetansthapp@gmail.com',
-      research_interests: 'Generative AI, Agentic AI, Computer Vision, Deep Learning',
-      bio: 'I am an MS student in Artificial Intelligence and a Graduate Research and Teaching Assistant at the University of Wyoming. I have three years of industry experience in AI-driven applications and intelligent automation. My research interests include Generative AI, Agentic AI, computer vision, and deep learning for developing intelligent and autonomous agricultural solutions.',
-      start_date: '',
-      image: '/images/Student/chetan.jpg',
-      cv: '',
-      social: {
-        linkedin: 'https://www.linkedin.com/in/chetanshrestha00/',
-        github: 'https://github.com/chetanstha',
-        website: 'https://cshrestha.com.np/'
-      }
-    },
-    {
       id: 'omor-faruk',
       name: 'Md Omor Faruk',
       designation: 'Ph.D. Candidate · Artificial Intelligence and Reinforcement Learning',
@@ -156,6 +139,23 @@ export const teamData = {
         linkedin: 'https://www.linkedin.com/in/dayanhafeez/',
         github: 'https://github.com/DayanHafeez',
         website: ''
+      }
+    },
+    {
+      id: 'chetan-shrestha',
+      name: 'Chetan Shrestha',
+      designation: 'M.S. in AI · Generative AI, Agentic AI',
+      degree_type: 'M.S',
+      email: 'chetansthapp@gmail.com',
+      research_interests: 'Generative AI, Agentic AI, Computer Vision, Deep Learning',
+      bio: 'I am an MS student in Artificial Intelligence and a Graduate Research and Teaching Assistant at the University of Wyoming. I have three years of industry experience in AI-driven applications and intelligent automation. My research interests include Generative AI, Agentic AI, computer vision, and deep learning for developing intelligent and autonomous agricultural solutions.',
+      start_date: '',
+      image: '/images/Student/chetan.jpg',
+      cv: '',
+      social: {
+        linkedin: 'https://www.linkedin.com/in/chetanshrestha00/',
+        github: 'https://github.com/chetanstha',
+        website: 'https://cshrestha.com.np/'
       }
     }
   ]
